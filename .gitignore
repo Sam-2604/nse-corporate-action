@@ -1,0 +1,8 @@
+__pycache__
+.venv
+CSV output/
+NseUtility.py
+STUDY.md
+website_page.md
+FEEDBACK.md
+.pytest_cache
